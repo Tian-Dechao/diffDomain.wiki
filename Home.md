@@ -1,8 +1,9 @@
-Welcome to the DiffDomain wiki!   
-Let's get started with some examples of real data~
+Welcome to the DiffDomain wiki! 
+There is a summary of usage.  
 
+# Usage
 
-# Main method
+## Main method
 
 **Usage:**  
     python diffdomains.py dvsd one \<chr> \<start> \<end> \<hic0> \<hic1> [options]  
@@ -27,7 +28,7 @@ Let's get started with some examples of real data~
   1. for most of the bulk Hi-C data, such as hic data in Adiden [Reference], results is not sensitive to the exact value of --f.  
   2. For single-cell Hi-C data, recommend users try multiple values of --f and choose one with acceptable number of TADs compared. Due to high sparisity in single-cell Hi-C data and variation in imputation methods (such as scHiCluster, Higashi, scVI-3D), we did not set a default value of --f.  
 
-# Classification
+## Classification
 **Usage:**  
     python classification.py -d \<result_of_diffdomains.py_multiple> -t \ <tadlist_of_condition2> [options]
 
@@ -45,3 +46,5 @@ Note:
 You can set the --limit to adjust the 'common boundary'.  
 As said in paper,we use '3bin' as the filter of common boundaies.  
 That means if we use the 10kb resolution, we will set --limit as 30000, and if 25kb resolution, --limit will be 75000.
+
+Now, Let's get started with some examples of real data in next chapters!
