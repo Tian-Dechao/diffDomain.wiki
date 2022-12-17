@@ -1,4 +1,4 @@
-diffDomain also provide visualization function to visualize Hi-C matrices side-by-side.
+DiffDomain also provide visualization function to visualize Hi-C matrices side-by-side.
 
 - Usage: scriptname visualization \<chr> \<start> \<end> \<hic0> \<hic1> [options]
 
