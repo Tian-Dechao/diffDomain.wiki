@@ -47,4 +47,9 @@ You can set the --limit to adjust the 'common boundary'.
 As said in paper,we use '3bin' as the filter of common boundaies.  
 That means if we use the 10kb resolution, we will set --limit as 30000, and if 25kb resolution, --limit will be 75000.
 
+# Questions
+If you encounter the following question, please don't  be too worried.
+- **AttributeError: 'function' object has no attribute 'straw'** :
+You can open the \_\_init\_\_.py of straw ( its pathway will be reported in the error, for example "/home/gum/.conda/envs/diffDomain/lib/python2.7/site-packages/straw/__ init_.py" ) and then deleted the sentence “straw = straw_module.straw”
+
 Now, Let's get started with some examples of real data in next chapters!
