@@ -6,5 +6,5 @@ Running the command
 - Usage: scriptname dvsd one \<chr> \<start> \<end> \<hic0> \<hic1> [options]
 
 ```
-python diffdomain/diffdomains.py dvsd one 1 163500000 165000000 data/single-TAD/GM12878_chr1_163500000_165000000_res_10k.txt data/single-TAD/K562_chr1_163500000_165000000_res_10k.txt --reso 10000 --ofile res/chr1_163500000_165000000.txt
+python diffdomain-py3/diffdomains.py dvsd one 1 163500000 165000000 data/GSE63525_GM12878_insitu_primary_replicate_combined.hic data/GSE63525_K562_combined.hic --reso 10000 --ofile output/example1_chr1_163500000_165000000.txt
 ```
