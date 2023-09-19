@@ -44,12 +44,6 @@ data/GSE63525_K562_combined.hic \
 --min_nbin 5  --f 0.1 \
 --svsfile svsfile  --fsvs K562_SVs.bed
 ```
-<center class="half">
-    < img src="figures/GM12878_chr10_demo.png" width="400"/> < img src="figures/K562_chr10_demo.png" width="400"/>
-</center>
-
->  Picture on the left is the GM12878 Hi-C and picture on the right is the K562 Hi-C of region chr10:103580000-103875000
-
 
 
 - This is an example where SVs lead to matrix gaps exceeding 80% of the matrix size. When the number of missing values in the matrix exceeds 80% of the matrix size, this method considers the corresponding TADs to have been reorganized, and directly outputs the p-value.
@@ -62,6 +56,3 @@ data/GSM4969657_DIPGXIII-un-hic.hic \
 --svsfile svsfile  -fsvs DIPGXIII_SVs.bed
 ```
 
-< img width="600" alt="image" src="figures/DIPGXIII_chr12_demo.png">
-
->   This is the DIPGXIII Hi-C of region chr12:11210000-11490000
