@@ -12,3 +12,5 @@ data/GSE63525_K562_combined.hic \
 --reso 10000 \
 --ofile output/example1_chr1_163500000_165000000.txt
 ```
+
+If the input is cool or mcool file, the usage is the same.
