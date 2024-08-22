@@ -4,7 +4,7 @@ Data is using Amazon.
 - Identify TADs in multiple chromosomes simultaneously. 
 
 ```
-python diffdomain-py3/diffdomains.py dvsd multiple https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic data/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt --ofile res/temp/temp.txt
+python diffdomain-py3/diffdomains.py dvsd multiple https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic data/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt --ofile res/temp/temp.txt --reso 10000
 ```
 Results is saved to `<res/temp/temp.txt>`.
 
@@ -41,7 +41,7 @@ Results is saved to `<res/reorganized_TADs_GM12878_K562_subtypes.txt>`.
 Running the command:
 
 ```
-python diffdomain-py3/subdivide_strength_change.py -f res/reorganized_TADs_GM12878_K562_subtypes.txt -h1 https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic -h2 https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic -t1 data/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt -t2 data/GSE63525_K562_Arrowhead_domainlist.txt --out res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt
+python diffdomain-py3/subdivide_strength_change.py -f res/reorganized_TADs_GM12878_K562_subtypes.txt -h1 https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic -h2 https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic -t1 data/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt -t2 data/GSE63525_K562_Arrowhead_domainlist.txt --out res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt --reso 10000
 ```
 Final results is saved to `<res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt>`.
 
